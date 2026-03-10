@@ -2,16 +2,18 @@
 //  NextRaceApp.swift
 //  NextRace
 //
-//  Created by David Cantú Cabello on 09/03/26.
+//  Created by David Cantú Cabello on 05/03/26.
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct NextRaceApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NextRaceListView()
         }
+        .modelContainer(for: [NextRace.self])
     }
 }
